@@ -1,0 +1,1 @@
+Every repo I own is a one-file program in a tuxedo — MIT license, rank badges, two byte-identical test runs — all dressed up to output a single line of text.
